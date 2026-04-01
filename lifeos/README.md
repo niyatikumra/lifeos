@@ -1,16 +1,42 @@
-# React + Vite
+# 🚀 LifeOS
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A personal productivity dashboard that helps you manage your tasks, expenses, and mood in one place.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
 
-## React Compiler
+- 🔐 User Authentication (Login/Signup)
+- ✅ Task Management (Add, Delete, Complete tasks)
+- 💰 Expense Tracker with category insights
+- 😊 Mood Tracker with daily logs
+- 📊 Analytics Dashboard (charts & insights)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠 Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Frontend: React, CSS
+- Backend: Flask (Python)
+- Database: SQLite
+- Charts: Recharts
+
+---
+
+## 📊 Key Highlights
+
+- Track your productivity using tasks
+- Analyze your spending with visual charts
+- Monitor mood trends over time
+- Dashboard gives quick insights
+
+---
+
+## 🚀 How to Run
+
+### Backend
+
+```bash
+cd backend
+pip install -r requirements.txt
+python app.py
