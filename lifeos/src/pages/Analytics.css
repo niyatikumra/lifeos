@@ -1,0 +1,98 @@
+.analytics-page {
+  padding: 20px;
+}
+
+/* GRID */
+.stat-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* CARD */
+.stat-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  border: 1px solid #ede9fa;
+  box-shadow: 0 4px 16px rgba(106, 90, 205, 0.08);
+  transition: all 0.2s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(106, 90, 205, 0.15);
+}
+
+/* HEADER */
+.stat-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+/* LABEL */
+.stat-label {
+  font-size: 12px;
+  color: #888;
+  text-transform: uppercase;
+}
+
+/* VALUE */
+.stat-value {
+  font-size: 28px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 8px;
+}
+
+/* FOOTER */
+.stat-footer {
+  font-size: 12px;
+  color: #666;
+}
+
+/* ICON */
+.stat-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f3f0ff;
+}
+
+/* COLORS */
+.stat-card.success .stat-icon {
+  background: #e6f7ee;
+}
+
+.stat-card.warning .stat-icon {
+  background: #fff4e5;
+}
+
+.stat-card.danger .stat-icon {
+  background: #ffeaea;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .stat-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .stat-row {
+    grid-template-columns: 1fr;
+  }
+}
+.chart-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 16px;
+  margin-top: 20px;
+  box-shadow: 0 4px 16px rgba(106,90,205,.08);
+}

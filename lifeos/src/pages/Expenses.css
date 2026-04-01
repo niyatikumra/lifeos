@@ -1,0 +1,44 @@
+/* Header layout fix */
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Filters wrapper */
+.filters-wrapper {
+  width: 100%;
+}
+
+/* MAIN FIX */
+.filters {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* IMPORTANT: override global shit */
+.filters input {
+  width: 200px !important;
+  padding: 10px;
+  border: 1px solid #E5E7EB;
+  border-radius: 8px;
+}
+
+/* Button styling */
+.clear-btn {
+  padding: 10px 16px;
+  background: #6a5acd;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.clear-btn:hover {
+  background: #5941c4;
+}
+.filters input {
+  width: 200px !important;
+}
